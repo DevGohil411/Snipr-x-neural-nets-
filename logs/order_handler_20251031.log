@@ -1,0 +1,72 @@
+2025-10-31 12:34:49 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 12:34:49 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T12:34:49.139800', 'filled_at': '2025-10-31T12:34:49.240744', 'average_fill_price': 2650.7639651207473, 'commission': 1e-05, 'slippage': 0.2639651207471315}
+2025-10-31 12:34:49 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 12:34:49 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 12:34:49 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 13:12:44 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:12:44 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:12:44.772418', 'filled_at': '2025-10-31T13:12:44.872652', 'average_fill_price': 2650.0110150490887, 'commission': 1e-05, 'slippage': -0.48898495091134975}
+2025-10-31 13:12:44 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:12:45 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:12:46 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 13:12:46 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 13:12:46 | ERROR    | order_handler | Order validation failed: Invalid symbol: 
+2025-10-31 13:12:46 | ERROR    | order_handler | Order ORD_PAPER_99999999 not found in open orders
+2025-10-31 13:13:13 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:13:13 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:13:13.184870', 'filled_at': '2025-10-31T13:13:13.285466', 'average_fill_price': 2650.201883305797, 'commission': 1e-05, 'slippage': -0.2981166942031158}
+2025-10-31 13:13:13 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:13:14 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:13:15 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 13:13:15 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 13:13:15 | ERROR    | order_handler | Order validation failed: Invalid symbol: 
+2025-10-31 13:13:15 | ERROR    | order_handler | Order ORD_PAPER_99999999 not found in open orders
+2025-10-31 13:14:00 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:14:00 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:14:00.671649', 'filled_at': '2025-10-31T13:14:00.773082', 'average_fill_price': 2650.59605209296, 'commission': 1e-05, 'slippage': 0.09605209295971706}
+2025-10-31 13:14:00 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:14:01 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:14:02 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 13:14:02 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 13:14:02 | ERROR    | order_handler | Order validation failed: Invalid symbol: 
+2025-10-31 13:14:02 | ERROR    | order_handler | Order ORD_PAPER_99999999 not found in open orders
+2025-10-31 13:14:38 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:14:38 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:14:38.663613', 'filled_at': '2025-10-31T13:14:38.765405', 'average_fill_price': 2650.1224972955215, 'commission': 1e-05, 'slippage': -0.3775027044784294}
+2025-10-31 13:14:38 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:14:38 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 13:14:38 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 13:23:35 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:23:42 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:23:42.355451', 'filled_at': '2025-10-31T13:23:42.456011', 'average_fill_price': 2650.2509919631184, 'commission': 1e-05, 'slippage': -0.24900803688138062}
+2025-10-31 13:23:42 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:23:43 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:23:44 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_complete'}
+2025-10-31 13:23:44 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_complete
+2025-10-31 13:24:53 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:25:00 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:25:00.395697', 'filled_at': '2025-10-31T13:25:00.497074', 'average_fill_price': 2650.6829621938086, 'commission': 1e-05, 'slippage': 0.18296219380856704}
+2025-10-31 13:25:00 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:25:01 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:25:02 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_complete'}
+2025-10-31 13:25:02 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_complete
+2025-10-31 13:26:54 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:27:01 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:27:01.227877', 'filled_at': '2025-10-31T13:27:01.328237', 'average_fill_price': 2650.0644200127786, 'commission': 1e-05, 'slippage': -0.43557998722126556}
+2025-10-31 13:27:01 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:27:02 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:27:02 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_complete'}
+2025-10-31 13:27:02 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_complete
+2025-10-31 13:36:44 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 13:36:51 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T13:36:51.537446', 'filled_at': '2025-10-31T13:36:51.639037', 'average_fill_price': 2650.6775887208646, 'commission': 1e-05, 'slippage': 0.17758872086460475}
+2025-10-31 13:36:51 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 13:36:52 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 13:36:53 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_complete'}
+2025-10-31 13:36:53 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_complete
+2025-10-31 23:31:00 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 23:31:00 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T23:31:00.229355', 'filled_at': '2025-10-31T23:31:00.330314', 'average_fill_price': 2650.8321676773853, 'commission': 1e-05, 'slippage': 0.3321676773853456}
+2025-10-31 23:31:00 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 23:31:01 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 23:31:02 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_completed'}
+2025-10-31 23:31:02 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_completed
+2025-10-31 23:31:02 | ERROR    | order_handler | Order validation failed: Invalid symbol: 
+2025-10-31 23:31:02 | ERROR    | order_handler | Order ORD_PAPER_99999999 not found in open orders
+2025-10-31 23:32:20 | INFO     | order_handler | OrderHandler initialized | Broker: paper
+2025-10-31 23:32:27 | INFO     | order_handler | TRADE: OPEN_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'symbol': 'XAUUSD', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'filled_quantity': 0.1, 'status': 'FILLED', 'price': 2650.5, 'stop_price': None, 'take_profit': 2660.0, 'stop_loss': 2645.0, 'created_at': '2025-10-31T23:32:27.691929', 'filled_at': '2025-10-31T23:32:27.793129', 'average_fill_price': 2650.4600389911734, 'commission': 1e-05, 'slippage': -0.03996100882667264}
+2025-10-31 23:32:27 | INFO     | order_handler | ✅ Order opened successfully: ORD_PAPER_00000001
+2025-10-31 23:32:28 | INFO     | order_handler | ✅ Order ORD_PAPER_00000001 modified successfully
+2025-10-31 23:32:29 | INFO     | order_handler | TRADE: CLOSE_BUY XAUUSD - {'order_id': 'ORD_PAPER_00000001', 'reason': 'test_complete'}
+2025-10-31 23:32:29 | INFO     | order_handler | ✅ Order closed successfully: ORD_PAPER_00000001 | Reason: test_complete

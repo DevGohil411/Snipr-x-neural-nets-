@@ -1,0 +1,41 @@
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 🧠 Adaptive Learning Engine initialized
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: -5.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 📊 Signal recorded | Outcome: 10.00
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 
+======================================================================
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 🧠 TRAINING META-MODEL
+2025-11-01 01:23:12 | INFO     | adaptive_learning | ======================================================================
+2025-11-01 01:23:12 | INFO     | adaptive_learning |    Training samples: 30
+2025-11-01 01:23:12 | INFO     | adaptive_learning |    Positive outcomes: 11 (36.67%)
+2025-11-01 01:23:12 | INFO     | adaptive_learning |    Training accuracy: 100.00%
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 💾 Meta-model saved to: data
+2025-11-01 01:23:12 | INFO     | adaptive_learning | ✅ Meta-model training complete!
+2025-11-01 01:23:12 | INFO     | adaptive_learning | 🎯 Trust score: 0.51

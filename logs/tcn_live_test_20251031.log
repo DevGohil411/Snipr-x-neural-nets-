@@ -1,0 +1,38 @@
+2025-10-31 19:40:33 | INFO     | tcn_live_test | 📊 Loading live data from: data/raw/XAUUSD_15m_20251031_133644.csv
+2025-10-31 19:40:33 | INFO     | tcn_live_test | ✅ Data loaded: 1000 bars
+2025-10-31 19:40:33 | INFO     | tcn_live_test |    Date range: 2025-10-16 12:30:00 to 2025-10-31 10:00:00
+2025-10-31 19:40:33 | INFO     | tcn_live_test |    Latest close: 4025.48
+2025-10-31 19:40:33 | INFO     | tcn_live_test | 
+🧠 Initializing TCN Trading System...
+2025-10-31 19:40:33 | INFO     | tcn_live_test | 
+🚀 Training TCN on live MT5 data...
+2025-10-31 19:40:33 | INFO     | tcn_live_test |    Training bars: 800
+2025-10-31 19:40:33 | INFO     | tcn_live_test |    Validation bars: 200
+2025-10-31 19:41:46 | INFO     | tcn_live_test | 📊 Loading live data from: data/raw/XAUUSD_15m_20251031_133644.csv
+2025-10-31 19:41:46 | INFO     | tcn_live_test | ✅ Data loaded: 1000 bars
+2025-10-31 19:41:46 | INFO     | tcn_live_test |    Date range: 2025-10-16 12:30:00 to 2025-10-31 10:00:00
+2025-10-31 19:41:46 | INFO     | tcn_live_test |    Latest close: 4025.48
+2025-10-31 19:41:46 | INFO     | tcn_live_test | 
+🧠 Initializing TCN Trading System...
+2025-10-31 19:41:46 | INFO     | tcn_live_test | 
+🚀 Training TCN on live MT5 data...
+2025-10-31 19:41:46 | INFO     | tcn_live_test |    Training bars: 800
+2025-10-31 19:41:46 | INFO     | tcn_live_test |    Validation bars: 200
+2025-10-31 19:41:52 | INFO     | tcn_live_test | 
+🎯 Testing prediction on latest 100 bars...
+2025-10-31 19:41:52 | INFO     | tcn_live_test | 
+✅ Live data test complete!
+2025-10-31 19:44:59 | INFO     | tcn_live_test | 📊 Loading live data from: data/raw/XAUUSD_15m_20251031_133644.csv
+2025-10-31 19:44:59 | INFO     | tcn_live_test | ✅ Data loaded: 1000 bars
+2025-10-31 19:44:59 | INFO     | tcn_live_test |    Date range: 2025-10-16 12:30:00 to 2025-10-31 10:00:00
+2025-10-31 19:44:59 | INFO     | tcn_live_test |    Latest close: 4025.48
+2025-10-31 19:44:59 | INFO     | tcn_live_test | 
+🧠 Initializing TCN Trading System...
+2025-10-31 19:44:59 | INFO     | tcn_live_test | 
+🚀 Training TCN on live MT5 data...
+2025-10-31 19:44:59 | INFO     | tcn_live_test |    Training bars: 800
+2025-10-31 19:44:59 | INFO     | tcn_live_test |    Validation bars: 200
+2025-10-31 19:45:04 | INFO     | tcn_live_test | 
+🎯 Testing prediction on latest 100 bars...
+2025-10-31 19:45:04 | INFO     | tcn_live_test | 
+✅ Live data test complete!

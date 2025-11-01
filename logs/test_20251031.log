@@ -1,0 +1,4 @@
+2025-10-31 13:14:24 | INFO     | test | Logger system initialized successfully
+2025-10-31 13:14:24 | INFO     | test | TRADE: BUY XAUUSD - {'lot': 0.1, 'price': 2650.5}
+2025-10-31 23:30:29 | INFO     | test | Logger system initialized successfully
+2025-10-31 23:30:29 | INFO     | test | TRADE: BUY XAUUSD - {'lot': 0.1, 'price': 2650.5}

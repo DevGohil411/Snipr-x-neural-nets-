@@ -1,0 +1,7 @@
+2025-11-01 01:23:12 | INFO     | context_filter | 🔍 Context Filter initialized
+2025-11-01 01:23:12 | INFO     | context_filter |    Min confidence: 0.65
+2025-11-01 01:23:12 | INFO     | context_filter |    Min trust score: 0.6
+2025-11-01 01:23:12 | INFO     | context_filter |    Min signal strength: 0.55
+2025-11-01 01:23:12 | INFO     | context_filter | ❌ REJECTED: Context uncertain: 0.29 < 0.65
+2025-11-01 01:23:12 | INFO     | context_filter | ❌ REJECTED: Signal too weak: 0.45 < 0.55
+2025-11-01 01:23:12 | INFO     | context_filter | ❌ REJECTED: Context uncertain: 0.29 < 0.65

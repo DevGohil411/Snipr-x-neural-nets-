@@ -1,0 +1,20 @@
+2025-11-01 01:23:12 | INFO     | market_intel | 🧠 Market Intelligence Manager initialized
+2025-11-01 01:23:12 | INFO     | market_intel | 
+======================================================================
+2025-11-01 01:23:12 | INFO     | market_intel | 🧠 UPDATING MARKET INTELLIGENCE
+2025-11-01 01:23:12 | INFO     | market_intel | ======================================================================
+2025-11-01 01:23:12 | INFO     | market_intel | 📊 Volatility Regime: low_vol (0.0000)
+2025-11-01 01:23:12 | INFO     | market_intel | 📈 Trend Strength: 0.09
+2025-11-01 01:23:12 | INFO     | market_intel | 😊 Sentiment Score: -0.00
+2025-11-01 01:23:12 | INFO     | market_intel | 🌐 Macro Alignment: 0.50
+2025-11-01 01:23:12 | INFO     | market_intel | 🌍 Market Phase: ranging
+2025-11-01 01:23:12 | INFO     | market_intel | 
+📊 Context Summary:
+2025-11-01 01:23:12 | INFO     | market_intel |    regime: ranging
+2025-11-01 01:23:12 | INFO     | market_intel |    volatility_state: low_vol
+2025-11-01 01:23:12 | INFO     | market_intel |    trend_strength: 0.08706497300849525
+2025-11-01 01:23:12 | INFO     | market_intel |    sentiment_score: -4.152761369237708e-06
+2025-11-01 01:23:12 | INFO     | market_intel |    macro_alignment: 0.5021977331784417
+2025-11-01 01:23:12 | INFO     | market_intel |    confidence: 0.2946313530934685
+2025-11-01 01:23:12 | INFO     | market_intel | 
+💾 Context saved to: data\market_context.json

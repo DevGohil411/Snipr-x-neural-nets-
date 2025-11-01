@@ -1,0 +1,506 @@
+2025-10-31 12:34:49 | INFO     | main | Session ID: SX_20251031_123449
+2025-10-31 12:34:49 | INFO     | main | Symbol: XAUUSD
+2025-10-31 12:34:49 | INFO     | main | Timeframe: 15m
+2025-10-31 12:34:49 | INFO     | main | Model: LSTM_Attention
+2025-10-31 12:34:49 | INFO     | main | 🔧 Initializing modules...
+2025-10-31 12:34:49 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 12:34:49 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 12:34:49 | INFO     | main | ⏳ Other modules pending implementation...
+2025-10-31 12:34:49 | INFO     | main | ✅ System initialization complete!
+2025-10-31 12:34:49 | INFO     | main | 
+🧪 Testing Execution System...
+2025-10-31 12:34:49 | INFO     | main | ✅ Test order opened: ORD_PAPER_00000001
+2025-10-31 12:34:49 | INFO     | main | 📊 Performance: {'total_orders': 1, 'successful_orders': 1, 'failed_orders': 0, 'success_rate': '100.00%', 'open_positions': 1, 'closed_positions': 0}
+2025-10-31 13:14:38 | INFO     | main | Session ID: SX_20251031_131438
+2025-10-31 13:14:38 | INFO     | main | Symbol: XAUUSD
+2025-10-31 13:14:38 | INFO     | main | Timeframe: 15m
+2025-10-31 13:14:38 | INFO     | main | Model: LSTM_Attention
+2025-10-31 13:14:38 | INFO     | main | 🔧 Initializing modules...
+2025-10-31 13:14:38 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 13:14:38 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 13:14:38 | INFO     | main | ⏳ Other modules pending implementation...
+2025-10-31 13:14:38 | INFO     | main | ✅ System initialization complete!
+2025-10-31 13:14:38 | INFO     | main | 
+🧪 Testing Execution System...
+2025-10-31 13:14:38 | INFO     | main | ✅ Test order opened: ORD_PAPER_00000001
+2025-10-31 13:14:38 | INFO     | main | 📊 Performance: {'total_orders': 1, 'successful_orders': 1, 'failed_orders': 0, 'success_rate': '100.00%', 'open_positions': 1, 'closed_positions': 0}
+2025-10-31 13:23:35 | INFO     | main | Session ID: SX_20251031_132335
+2025-10-31 13:23:35 | INFO     | main | Symbol: XAUUSD
+2025-10-31 13:23:35 | INFO     | main | Timeframe: 15m
+2025-10-31 13:23:35 | INFO     | main | Model: LSTM_Attention
+2025-10-31 13:23:35 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:35 | INFO     | main | 🔧 INITIALIZING ALL MODULES
+2025-10-31 13:23:35 | INFO     | main | ======================================================================
+
+2025-10-31 13:23:35 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 13:23:35 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:35 | INFO     | main | 🔌 CONNECTING TO MT5 LIVE ACCOUNT
+2025-10-31 13:23:35 | INFO     | main | ======================================================================
+2025-10-31 13:23:35 | INFO     | main | Account: 10007121964
+2025-10-31 13:23:35 | INFO     | main | Server: MetaQuotes-Demo
+2025-10-31 13:23:35 | INFO     | main | ✅ Successfully connected to MT5 LIVE!
+2025-10-31 13:23:35 | INFO     | main | 
+📊 Account Information:
+2025-10-31 13:23:35 | INFO     | main |    Balance:     $98,489.20
+2025-10-31 13:23:35 | INFO     | main |    Equity:      $98,489.20
+2025-10-31 13:23:35 | INFO     | main |    Free Margin: $98,489.20
+2025-10-31 13:23:35 | INFO     | main |    Currency:    USD
+2025-10-31 13:23:35 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 13:23:35 | INFO     | main | ✅ Data Loader initialized
+2025-10-31 13:23:35 | INFO     | main | ✅ Feature Engineer initialized
+2025-10-31 13:23:35 | INFO     | main | ✅ Advanced Feature Engineer initialized
+2025-10-31 13:23:35 | INFO     | main | ✅ Risk Manager initialized
+2025-10-31 13:23:35 | INFO     | main | ⏳ Neural Model (TensorFlow) - Optional, skipped for now
+2025-10-31 13:23:35 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:35 | INFO     | main | ✅ SYSTEM INITIALIZATION COMPLETE!
+2025-10-31 13:23:35 | INFO     | main | ======================================================================
+2025-10-31 13:23:35 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:35 | INFO     | main | 📊 TESTING DATA PIPELINE
+2025-10-31 13:23:35 | INFO     | main | ======================================================================
+
+2025-10-31 13:23:35 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:35 | INFO     | main | 📈 FETCHING LIVE DATA: XAUUSD 15m
+2025-10-31 13:23:35 | INFO     | main | ======================================================================
+2025-10-31 13:23:35 | INFO     | main | ✅ Fetched 1000 bars
+2025-10-31 13:23:35 | INFO     | main |    Date range: 2025-10-16 12:15:00 to 2025-10-31 09:45:00
+2025-10-31 13:23:35 | INFO     | main | 💾 Data saved to: data\raw\XAUUSD_15m_20251031_132335.csv
+2025-10-31 13:23:35 | INFO     | main | 
+🔧 Applying basic features...
+2025-10-31 13:23:35 | INFO     | main | ✅ Basic features: 28 columns
+2025-10-31 13:23:35 | INFO     | main | 
+🔬 Applying advanced quant features...
+2025-10-31 13:23:42 | INFO     | main | ✅ Advanced features: 29 columns
+2025-10-31 13:23:42 | INFO     | main | 
+✅ Data pipeline test complete!
+2025-10-31 13:23:42 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:42 | INFO     | main | 🧪 TESTING EXECUTION SYSTEM
+2025-10-31 13:23:42 | INFO     | main | ======================================================================
+
+2025-10-31 13:23:42 | INFO     | main | 📊 Test 1: Opening BUY order
+2025-10-31 13:23:42 | INFO     | main | ✅ Order opened: ORD_PAPER_00000001
+2025-10-31 13:23:43 | INFO     | main | 
+📊 Test 2: Modifying order
+2025-10-31 13:23:43 | INFO     | main | 
+📊 Test 3: Closing order
+2025-10-31 13:23:44 | INFO     | main | 
+📊 Performance Metrics:
+2025-10-31 13:23:44 | INFO     | main |    total_orders: 1
+2025-10-31 13:23:44 | INFO     | main |    successful_orders: 1
+2025-10-31 13:23:44 | INFO     | main |    failed_orders: 0
+2025-10-31 13:23:44 | INFO     | main |    success_rate: 100.00%
+2025-10-31 13:23:44 | INFO     | main |    open_positions: 0
+2025-10-31 13:23:44 | INFO     | main |    closed_positions: 1
+2025-10-31 13:23:44 | INFO     | main | 
+✅ Execution system test complete!
+2025-10-31 13:23:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:44 | INFO     | main | 🛡️  TESTING RISK MANAGEMENT
+2025-10-31 13:23:44 | INFO     | main | ======================================================================
+
+2025-10-31 13:23:44 | INFO     | main | 📊 CVaR (95%): 0.0265
+2025-10-31 13:23:44 | INFO     | main | 📊 Kelly (Half): 0.0400
+2025-10-31 13:23:44 | INFO     | main | 
+📊 Running Monte Carlo simulation...
+2025-10-31 13:23:44 | INFO     | main |    Expected Final: $101,036.81
+2025-10-31 13:23:44 | INFO     | main |    Prob of Profit: 99.60%
+2025-10-31 13:23:44 | INFO     | main |    Expected Max DD: 0.18%
+2025-10-31 13:23:44 | INFO     | main | 
+✅ Risk system test complete!
+2025-10-31 13:23:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:23:44 | INFO     | main | 🧠 NEURAL MODEL TEST - SKIPPED
+2025-10-31 13:23:44 | INFO     | main | ======================================================================
+
+2025-10-31 13:23:44 | WARNING  | main | ⚠️  TensorFlow/Keras not installed
+2025-10-31 13:23:44 | INFO     | main |    Neural model testing skipped
+2025-10-31 13:23:44 | INFO     | main |    Install with: pip install tensorflow
+2025-10-31 13:24:53 | INFO     | main | Session ID: SX_20251031_132453
+2025-10-31 13:24:53 | INFO     | main | Symbol: XAUUSD
+2025-10-31 13:24:53 | INFO     | main | Timeframe: 15m
+2025-10-31 13:24:53 | INFO     | main | Model: LSTM_Attention
+2025-10-31 13:24:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:24:53 | INFO     | main | 🔧 INITIALIZING ALL MODULES
+2025-10-31 13:24:53 | INFO     | main | ======================================================================
+
+2025-10-31 13:24:53 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 13:24:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:24:53 | INFO     | main | 🔌 CONNECTING TO MT5 LIVE ACCOUNT
+2025-10-31 13:24:53 | INFO     | main | ======================================================================
+2025-10-31 13:24:53 | INFO     | main | Account: 10007121964
+2025-10-31 13:24:53 | INFO     | main | Server: MetaQuotes-Demo
+2025-10-31 13:24:53 | INFO     | main | ✅ Successfully connected to MT5 LIVE!
+2025-10-31 13:24:53 | INFO     | main | 
+📊 Account Information:
+2025-10-31 13:24:53 | INFO     | main |    Balance:     $98,489.20
+2025-10-31 13:24:53 | INFO     | main |    Equity:      $98,489.20
+2025-10-31 13:24:53 | INFO     | main |    Free Margin: $98,489.20
+2025-10-31 13:24:53 | INFO     | main |    Currency:    USD
+2025-10-31 13:24:53 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 13:24:53 | INFO     | main | ✅ Data Loader initialized
+2025-10-31 13:24:53 | INFO     | main | ✅ Feature Engineer initialized
+2025-10-31 13:24:53 | INFO     | main | ✅ Advanced Feature Engineer initialized
+2025-10-31 13:24:53 | INFO     | main | ✅ Risk Manager initialized
+2025-10-31 13:24:53 | INFO     | main | ⏳ Neural Model (TensorFlow) - Optional, skipped for now
+2025-10-31 13:24:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:24:53 | INFO     | main | ✅ SYSTEM INITIALIZATION COMPLETE!
+2025-10-31 13:24:53 | INFO     | main | ======================================================================
+2025-10-31 13:24:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:24:53 | INFO     | main | 📊 TESTING DATA PIPELINE
+2025-10-31 13:24:53 | INFO     | main | ======================================================================
+
+2025-10-31 13:24:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:24:53 | INFO     | main | 📈 FETCHING LIVE DATA: XAUUSD 15m
+2025-10-31 13:24:53 | INFO     | main | ======================================================================
+2025-10-31 13:24:53 | INFO     | main | ✅ Fetched 1000 bars
+2025-10-31 13:24:53 | INFO     | main |    Date range: 2025-10-16 12:15:00 to 2025-10-31 09:45:00
+2025-10-31 13:24:53 | INFO     | main | 💾 Data saved to: data\raw\XAUUSD_15m_20251031_132453.csv
+2025-10-31 13:24:53 | INFO     | main | 
+🔧 Applying basic features...
+2025-10-31 13:24:53 | INFO     | main | ✅ Basic features: 28 columns
+2025-10-31 13:24:53 | INFO     | main | 
+🔬 Applying advanced quant features...
+2025-10-31 13:25:00 | INFO     | main | ✅ Advanced features: 29 columns
+2025-10-31 13:25:00 | INFO     | main | 
+✅ Data pipeline test complete!
+2025-10-31 13:25:00 | INFO     | main | 
+======================================================================
+2025-10-31 13:25:00 | INFO     | main | 🧪 TESTING EXECUTION SYSTEM
+2025-10-31 13:25:00 | INFO     | main | ======================================================================
+
+2025-10-31 13:25:00 | INFO     | main | 📊 Test 1: Opening BUY order
+2025-10-31 13:25:00 | INFO     | main | ✅ Order opened: ORD_PAPER_00000001
+2025-10-31 13:25:01 | INFO     | main | 
+📊 Test 2: Modifying order
+2025-10-31 13:25:01 | INFO     | main | 
+📊 Test 3: Closing order
+2025-10-31 13:25:02 | INFO     | main | 
+📊 Performance Metrics:
+2025-10-31 13:25:02 | INFO     | main |    total_orders: 1
+2025-10-31 13:25:02 | INFO     | main |    successful_orders: 1
+2025-10-31 13:25:02 | INFO     | main |    failed_orders: 0
+2025-10-31 13:25:02 | INFO     | main |    success_rate: 100.00%
+2025-10-31 13:25:02 | INFO     | main |    open_positions: 0
+2025-10-31 13:25:02 | INFO     | main |    closed_positions: 1
+2025-10-31 13:25:02 | INFO     | main | 
+✅ Execution system test complete!
+2025-10-31 13:25:02 | INFO     | main | 
+======================================================================
+2025-10-31 13:25:02 | INFO     | main | 🛡️  TESTING RISK MANAGEMENT
+2025-10-31 13:25:02 | INFO     | main | ======================================================================
+
+2025-10-31 13:25:02 | INFO     | main | 📊 CVaR (95%): 0.0368
+2025-10-31 13:25:02 | INFO     | main | 📊 Kelly (Half): 0.0400
+2025-10-31 13:25:02 | INFO     | main | 
+📊 Running Monte Carlo simulation...
+2025-10-31 13:25:02 | INFO     | main |    Expected Final: $100,499.08
+2025-10-31 13:25:02 | INFO     | main |    Prob of Profit: 87.20%
+2025-10-31 13:25:02 | INFO     | main |    Expected Max DD: 0.32%
+2025-10-31 13:25:02 | INFO     | main | 
+✅ Risk system test complete!
+2025-10-31 13:25:02 | INFO     | main | 
+======================================================================
+2025-10-31 13:25:02 | INFO     | main | 🧠 NEURAL MODEL TEST - SKIPPED
+2025-10-31 13:25:02 | INFO     | main | ======================================================================
+
+2025-10-31 13:25:02 | WARNING  | main | ⚠️  TensorFlow/Keras not installed
+2025-10-31 13:25:02 | INFO     | main |    Neural model testing skipped
+2025-10-31 13:25:02 | INFO     | main |    Install with: pip install tensorflow
+2025-10-31 13:26:54 | INFO     | main | Session ID: SX_20251031_132654
+2025-10-31 13:26:54 | INFO     | main | Symbol: XAUUSD
+2025-10-31 13:26:54 | INFO     | main | Timeframe: 15m
+2025-10-31 13:26:54 | INFO     | main | Model: LSTM_Attention
+2025-10-31 13:26:54 | INFO     | main | 
+======================================================================
+2025-10-31 13:26:54 | INFO     | main | 🔧 INITIALIZING ALL MODULES
+2025-10-31 13:26:54 | INFO     | main | ======================================================================
+
+2025-10-31 13:26:54 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 13:26:54 | INFO     | main | 
+======================================================================
+2025-10-31 13:26:54 | INFO     | main | 🔌 CONNECTING TO MT5 LIVE ACCOUNT
+2025-10-31 13:26:54 | INFO     | main | ======================================================================
+2025-10-31 13:26:54 | INFO     | main | Account: 10007121964
+2025-10-31 13:26:54 | INFO     | main | Server: MetaQuotes-Demo
+2025-10-31 13:26:54 | INFO     | main | ✅ Successfully connected to MT5 LIVE!
+2025-10-31 13:26:54 | INFO     | main | 
+📊 Account Information:
+2025-10-31 13:26:54 | INFO     | main |    Balance:     $98,489.20
+2025-10-31 13:26:54 | INFO     | main |    Equity:      $98,489.20
+2025-10-31 13:26:54 | INFO     | main |    Free Margin: $98,489.20
+2025-10-31 13:26:54 | INFO     | main |    Currency:    USD
+2025-10-31 13:26:54 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 13:26:54 | INFO     | main | ✅ Data Loader initialized
+2025-10-31 13:26:54 | INFO     | main | ✅ Feature Engineer initialized
+2025-10-31 13:26:54 | INFO     | main | ✅ Advanced Feature Engineer initialized
+2025-10-31 13:26:54 | INFO     | main | ✅ Risk Manager initialized
+2025-10-31 13:26:54 | INFO     | main | ⏳ Neural Model (TensorFlow) - Optional, skipped for now
+2025-10-31 13:26:54 | INFO     | main | 
+======================================================================
+2025-10-31 13:26:54 | INFO     | main | ✅ SYSTEM INITIALIZATION COMPLETE!
+2025-10-31 13:26:54 | INFO     | main | ======================================================================
+2025-10-31 13:26:54 | INFO     | main | 
+======================================================================
+2025-10-31 13:26:54 | INFO     | main | 📊 TESTING DATA PIPELINE
+2025-10-31 13:26:54 | INFO     | main | ======================================================================
+
+2025-10-31 13:26:54 | INFO     | main | 
+======================================================================
+2025-10-31 13:26:54 | INFO     | main | 📈 FETCHING LIVE DATA: XAUUSD 15m
+2025-10-31 13:26:54 | INFO     | main | ======================================================================
+2025-10-31 13:26:54 | INFO     | main | ✅ Fetched 1000 bars
+2025-10-31 13:26:54 | INFO     | main |    Date range: 2025-10-16 12:15:00 to 2025-10-31 09:45:00
+2025-10-31 13:26:54 | INFO     | main | 💾 Data saved to: data\raw\XAUUSD_15m_20251031_132654.csv
+2025-10-31 13:26:54 | INFO     | main | 
+🔧 Applying basic features...
+2025-10-31 13:26:54 | INFO     | main | ✅ Basic features: 28 columns
+2025-10-31 13:26:54 | INFO     | main | 
+🔬 Applying advanced quant features...
+2025-10-31 13:27:01 | INFO     | main | ✅ Advanced features: 29 columns
+2025-10-31 13:27:01 | INFO     | main | 
+✅ Data pipeline test complete!
+2025-10-31 13:27:01 | INFO     | main | 
+======================================================================
+2025-10-31 13:27:01 | INFO     | main | 🧪 TESTING EXECUTION SYSTEM
+2025-10-31 13:27:01 | INFO     | main | ======================================================================
+
+2025-10-31 13:27:01 | INFO     | main | 📊 Test 1: Opening BUY order
+2025-10-31 13:27:01 | INFO     | main | ✅ Order opened: ORD_PAPER_00000001
+2025-10-31 13:27:02 | INFO     | main | 
+📊 Test 2: Modifying order
+2025-10-31 13:27:02 | INFO     | main | 
+📊 Test 3: Closing order
+2025-10-31 13:27:02 | INFO     | main | 
+📊 Performance Metrics:
+2025-10-31 13:27:02 | INFO     | main |    total_orders: 1
+2025-10-31 13:27:02 | INFO     | main |    successful_orders: 1
+2025-10-31 13:27:02 | INFO     | main |    failed_orders: 0
+2025-10-31 13:27:02 | INFO     | main |    success_rate: 100.00%
+2025-10-31 13:27:02 | INFO     | main |    open_positions: 0
+2025-10-31 13:27:02 | INFO     | main |    closed_positions: 1
+2025-10-31 13:27:02 | INFO     | main | 
+✅ Execution system test complete!
+2025-10-31 13:27:02 | INFO     | main | 
+======================================================================
+2025-10-31 13:27:02 | INFO     | main | 🛡️  TESTING RISK MANAGEMENT
+2025-10-31 13:27:02 | INFO     | main | ======================================================================
+
+2025-10-31 13:27:02 | INFO     | main | 📊 CVaR (95%): 0.0373
+2025-10-31 13:27:02 | INFO     | main | 📊 Kelly (Half): 0.0400
+2025-10-31 13:27:02 | INFO     | main | 
+📊 Running Monte Carlo simulation...
+2025-10-31 13:27:03 | INFO     | main |    Expected Final: $100,469.92
+2025-10-31 13:27:03 | INFO     | main |    Prob of Profit: 89.70%
+2025-10-31 13:27:03 | INFO     | main |    Expected Max DD: 0.28%
+2025-10-31 13:27:03 | INFO     | main | 
+✅ Risk system test complete!
+2025-10-31 13:27:03 | INFO     | main | 
+======================================================================
+2025-10-31 13:27:03 | INFO     | main | 🧠 NEURAL MODEL TEST - SKIPPED
+2025-10-31 13:27:03 | INFO     | main | ======================================================================
+
+2025-10-31 13:27:03 | WARNING  | main | ⚠️  TensorFlow/Keras not installed
+2025-10-31 13:27:03 | INFO     | main |    Neural model testing skipped
+2025-10-31 13:27:03 | INFO     | main |    Install with: pip install tensorflow
+2025-10-31 13:36:44 | INFO     | main | Session ID: SX_20251031_133644
+2025-10-31 13:36:44 | INFO     | main | Symbol: XAUUSD
+2025-10-31 13:36:44 | INFO     | main | Timeframe: 15m
+2025-10-31 13:36:44 | INFO     | main | Model: LSTM_Attention
+2025-10-31 13:36:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:44 | INFO     | main | 🔧 INITIALIZING ALL MODULES
+2025-10-31 13:36:44 | INFO     | main | ======================================================================
+
+2025-10-31 13:36:44 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 13:36:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:44 | INFO     | main | 🔌 CONNECTING TO MT5 LIVE ACCOUNT
+2025-10-31 13:36:44 | INFO     | main | ======================================================================
+2025-10-31 13:36:44 | INFO     | main | Account: 10007121964
+2025-10-31 13:36:44 | INFO     | main | Server: MetaQuotes-Demo
+2025-10-31 13:36:44 | INFO     | main | ✅ Successfully connected to MT5 LIVE!
+2025-10-31 13:36:44 | INFO     | main | 
+📊 Account Information:
+2025-10-31 13:36:44 | INFO     | main |    Balance:     $98,489.20
+2025-10-31 13:36:44 | INFO     | main |    Equity:      $98,489.20
+2025-10-31 13:36:44 | INFO     | main |    Free Margin: $98,489.20
+2025-10-31 13:36:44 | INFO     | main |    Currency:    USD
+2025-10-31 13:36:44 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 13:36:44 | INFO     | main | ✅ Data Loader initialized
+2025-10-31 13:36:44 | INFO     | main | ✅ Feature Engineer initialized
+2025-10-31 13:36:44 | INFO     | main | ✅ Advanced Feature Engineer initialized
+2025-10-31 13:36:44 | INFO     | main | ✅ Risk Manager initialized
+2025-10-31 13:36:44 | INFO     | main | ⏳ Neural Model (TensorFlow) - Optional, skipped for now
+2025-10-31 13:36:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:44 | INFO     | main | ✅ SYSTEM INITIALIZATION COMPLETE!
+2025-10-31 13:36:44 | INFO     | main | ======================================================================
+2025-10-31 13:36:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:44 | INFO     | main | 📊 TESTING DATA PIPELINE
+2025-10-31 13:36:44 | INFO     | main | ======================================================================
+
+2025-10-31 13:36:44 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:44 | INFO     | main | 📈 FETCHING LIVE DATA: XAUUSD 15m
+2025-10-31 13:36:44 | INFO     | main | ======================================================================
+2025-10-31 13:36:44 | INFO     | main | ✅ Fetched 1000 bars
+2025-10-31 13:36:44 | INFO     | main |    Date range: 2025-10-16 12:30:00 to 2025-10-31 10:00:00
+2025-10-31 13:36:44 | INFO     | main | 💾 Data saved to: data\raw\XAUUSD_15m_20251031_133644.csv
+2025-10-31 13:36:44 | INFO     | main | 
+🔧 Applying basic features...
+2025-10-31 13:36:44 | INFO     | main | ✅ Basic features: 28 columns
+2025-10-31 13:36:44 | INFO     | main | 
+🔬 Applying advanced quant features...
+2025-10-31 13:36:51 | INFO     | main | ✅ Advanced features: 29 columns
+2025-10-31 13:36:51 | INFO     | main | 
+✅ Data pipeline test complete!
+2025-10-31 13:36:51 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:51 | INFO     | main | 🧪 TESTING EXECUTION SYSTEM
+2025-10-31 13:36:51 | INFO     | main | ======================================================================
+
+2025-10-31 13:36:51 | INFO     | main | 📊 Test 1: Opening BUY order
+2025-10-31 13:36:51 | INFO     | main | ✅ Order opened: ORD_PAPER_00000001
+2025-10-31 13:36:52 | INFO     | main | 
+📊 Test 2: Modifying order
+2025-10-31 13:36:53 | INFO     | main | 
+📊 Test 3: Closing order
+2025-10-31 13:36:53 | INFO     | main | 
+📊 Performance Metrics:
+2025-10-31 13:36:53 | INFO     | main |    total_orders: 1
+2025-10-31 13:36:53 | INFO     | main |    successful_orders: 1
+2025-10-31 13:36:53 | INFO     | main |    failed_orders: 0
+2025-10-31 13:36:53 | INFO     | main |    success_rate: 100.00%
+2025-10-31 13:36:53 | INFO     | main |    open_positions: 0
+2025-10-31 13:36:53 | INFO     | main |    closed_positions: 1
+2025-10-31 13:36:53 | INFO     | main | 
+✅ Execution system test complete!
+2025-10-31 13:36:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:53 | INFO     | main | 🛡️  TESTING RISK MANAGEMENT
+2025-10-31 13:36:53 | INFO     | main | ======================================================================
+
+2025-10-31 13:36:53 | INFO     | main | 📊 CVaR (95%): 0.0360
+2025-10-31 13:36:53 | INFO     | main | 📊 Kelly (Half): 0.0400
+2025-10-31 13:36:53 | INFO     | main | 
+📊 Running Monte Carlo simulation...
+2025-10-31 13:36:53 | INFO     | main |    Expected Final: $99,882.66
+2025-10-31 13:36:53 | INFO     | main |    Prob of Profit: 39.60%
+2025-10-31 13:36:53 | INFO     | main |    Expected Max DD: 0.47%
+2025-10-31 13:36:53 | INFO     | main | 
+✅ Risk system test complete!
+2025-10-31 13:36:53 | INFO     | main | 
+======================================================================
+2025-10-31 13:36:53 | INFO     | main | 🧠 NEURAL MODEL TEST - SKIPPED
+2025-10-31 13:36:53 | INFO     | main | ======================================================================
+
+2025-10-31 13:36:53 | WARNING  | main | ⚠️  TensorFlow/Keras not installed
+2025-10-31 13:36:53 | INFO     | main |    Neural model testing skipped
+2025-10-31 13:36:53 | INFO     | main |    Install with: pip install tensorflow
+2025-10-31 23:32:20 | INFO     | main | Session ID: SX_20251031_233220
+2025-10-31 23:32:20 | INFO     | main | Symbol: XAUUSD
+2025-10-31 23:32:20 | INFO     | main | Timeframe: 15m
+2025-10-31 23:32:20 | INFO     | main | Model: LSTM_Attention
+2025-10-31 23:32:20 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:20 | INFO     | main | 🔧 INITIALIZING ALL MODULES
+2025-10-31 23:32:20 | INFO     | main | ======================================================================
+
+2025-10-31 23:32:20 | INFO     | main | ✅ MT5 Connector initialized
+2025-10-31 23:32:20 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:20 | INFO     | main | 🔌 CONNECTING TO MT5 LIVE ACCOUNT
+2025-10-31 23:32:20 | INFO     | main | ======================================================================
+2025-10-31 23:32:20 | INFO     | main | Account: 10007121964
+2025-10-31 23:32:20 | INFO     | main | Server: MetaQuotes-Demo
+2025-10-31 23:32:20 | INFO     | main | ✅ Successfully connected to MT5 LIVE!
+2025-10-31 23:32:20 | INFO     | main | 
+📊 Account Information:
+2025-10-31 23:32:20 | INFO     | main |    Balance:     $98,489.20
+2025-10-31 23:32:20 | INFO     | main |    Equity:      $98,489.20
+2025-10-31 23:32:20 | INFO     | main |    Free Margin: $98,489.20
+2025-10-31 23:32:20 | INFO     | main |    Currency:    USD
+2025-10-31 23:32:20 | INFO     | main | ✅ Order Handler initialized (mode: paper)
+2025-10-31 23:32:20 | INFO     | main | ✅ Data Loader initialized
+2025-10-31 23:32:20 | INFO     | main | ✅ Feature Engineer initialized
+2025-10-31 23:32:20 | INFO     | main | ✅ Advanced Feature Engineer initialized
+2025-10-31 23:32:20 | INFO     | main | ✅ Risk Manager initialized
+2025-10-31 23:32:20 | INFO     | main | ⏳ Neural Model (TensorFlow) - Optional, skipped for now
+2025-10-31 23:32:20 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:20 | INFO     | main | ✅ SYSTEM INITIALIZATION COMPLETE!
+2025-10-31 23:32:20 | INFO     | main | ======================================================================
+2025-10-31 23:32:20 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:20 | INFO     | main | 📊 TESTING DATA PIPELINE
+2025-10-31 23:32:20 | INFO     | main | ======================================================================
+
+2025-10-31 23:32:20 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:20 | INFO     | main | 📈 FETCHING LIVE DATA: XAUUSD 15m
+2025-10-31 23:32:20 | INFO     | main | ======================================================================
+2025-10-31 23:32:20 | INFO     | main | ✅ Fetched 1000 bars
+2025-10-31 23:32:20 | INFO     | main |    Date range: 2025-10-16 22:30:00 to 2025-10-31 20:00:00
+2025-10-31 23:32:20 | INFO     | main | 💾 Data saved to: data\raw\XAUUSD_15m_20251031_233220.csv
+2025-10-31 23:32:20 | INFO     | main | 
+🔧 Applying basic features...
+2025-10-31 23:32:20 | INFO     | main | ✅ Basic features: 28 columns
+2025-10-31 23:32:20 | INFO     | main | 
+🔬 Applying advanced quant features...
+2025-10-31 23:32:27 | INFO     | main | ✅ Advanced features: 29 columns
+2025-10-31 23:32:27 | INFO     | main | 
+✅ Data pipeline test complete!
+2025-10-31 23:32:27 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:27 | INFO     | main | 🧪 TESTING EXECUTION SYSTEM
+2025-10-31 23:32:27 | INFO     | main | ======================================================================
+
+2025-10-31 23:32:27 | INFO     | main | 📊 Test 1: Opening BUY order
+2025-10-31 23:32:27 | INFO     | main | ✅ Order opened: ORD_PAPER_00000001
+2025-10-31 23:32:28 | INFO     | main | 
+📊 Test 2: Modifying order
+2025-10-31 23:32:29 | INFO     | main | 
+📊 Test 3: Closing order
+2025-10-31 23:32:29 | INFO     | main | 
+📊 Performance Metrics:
+2025-10-31 23:32:29 | INFO     | main |    total_orders: 1
+2025-10-31 23:32:29 | INFO     | main |    successful_orders: 1
+2025-10-31 23:32:29 | INFO     | main |    failed_orders: 0
+2025-10-31 23:32:29 | INFO     | main |    success_rate: 100.00%
+2025-10-31 23:32:29 | INFO     | main |    open_positions: 0
+2025-10-31 23:32:29 | INFO     | main |    closed_positions: 1
+2025-10-31 23:32:29 | INFO     | main | 
+✅ Execution system test complete!
+2025-10-31 23:32:29 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:29 | INFO     | main | 🛡️  TESTING RISK MANAGEMENT
+2025-10-31 23:32:29 | INFO     | main | ======================================================================
+
+2025-10-31 23:32:29 | INFO     | main | 📊 CVaR (95%): 0.0459
+2025-10-31 23:32:29 | INFO     | main | 📊 Kelly (Half): 0.0400
+2025-10-31 23:32:29 | INFO     | main | 
+📊 Running Monte Carlo simulation...
+2025-10-31 23:32:29 | INFO     | main |    Expected Final: $100,142.24
+2025-10-31 23:32:29 | INFO     | main |    Prob of Profit: 63.10%
+2025-10-31 23:32:29 | INFO     | main |    Expected Max DD: 0.41%
+2025-10-31 23:32:29 | INFO     | main | 
+✅ Risk system test complete!
+2025-10-31 23:32:29 | INFO     | main | 
+======================================================================
+2025-10-31 23:32:29 | INFO     | main | 🧠 NEURAL MODEL TEST - SKIPPED
+2025-10-31 23:32:29 | INFO     | main | ======================================================================
+
+2025-10-31 23:32:29 | WARNING  | main | ⚠️  TensorFlow/Keras not installed
+2025-10-31 23:32:29 | INFO     | main |    Neural model testing skipped
+2025-10-31 23:32:29 | INFO     | main |    Install with: pip install tensorflow
